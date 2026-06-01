@@ -1,0 +1,1 @@
+# SMS-MAN-Regional-Availability-Benchmark-2026-how-location-impacts-OTP-verification-performance
